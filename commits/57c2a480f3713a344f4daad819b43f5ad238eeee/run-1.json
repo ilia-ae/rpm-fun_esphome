@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "repository": "github/rpm-fun_esphome",
+ "commit": "57c2a480f3713a344f4daad819b43f5ad238eeee",
+ "ref": "refs/heads/main",
+ "event": "push",
+ "actor": "automation",
+ "workflow": "ci",
+ "job": "checks",
+ "run": {
+  "number": "1",
+  "attempt": "1",
+  "url": "https://forgejo-ha.ilia.ae/github/rpm-fun_esphome/actions/runs/1"
+ },
+ "runner": "",
+ "tools": {
+  "image": "localhost/ci-ansible:501ed5dbfff1",
+  "python": "3.13.18",
+  "ansible-core": "2.18.20",
+  "ansible-lint": "26.11.1",
+  "shellcheck": "0.10.0"
+ },
+ "started": "2026-12-04T09:04:55Z",
+ "finished": "2026-12-04T09:04:56Z",
+ "signature": {
+  "required": false,
+  "status": "unchecked",
+  "detail": "signed, but CI_ALLOWED_SIGNERS is empty",
+  "commits_checked": 1,
+  "signers": [],
+  "not_good": [
+   {
+    "commit": "57c2a480f3713a344f4daad819b43f5ad238eeee",
+    "status": "unchecked",
+    "author": "fedora.ilia.ae <fedora@ilia.ae>",
+    "subject": "Home CI: checks of this repository on the home Forgejo (ci-check: yaml)"
+   }
+  ],
+  "range_note": null,
+  "ok": true
+ },
+ "checks": [
+  {
+   "name": "yaml",
+   "command": "ci-check yaml",
+   "cwd": ".",
+   "exit_code": 0,
+   "result": "pass",
+   "seconds": 0.2,
+   "tail": [
+    "── yaml: 3 files",
+    "info  yamllint, relaxed: syntax, duplicate keys, anchors (no style rule)",
+    "ok    .forgejo/ci/config.yml",
+    "ok    .forgejo/workflows/ci.yml",
+    "ok    rpm-fun.yaml",
+    "yaml: 3 files, 0 new failures"
+   ]
+  }
+ ],
+ "result": "pass",
+ "reasons": []
+}
